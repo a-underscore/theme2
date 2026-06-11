@@ -1,0 +1,21 @@
+{
+  "name": "theme",
+  "displayName": "Theme",
+  "description": "A minimal dark grayscale theme with teal accents, ported from Vim.",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/theme-color-theme.json"
+      }
+    ]
+  }
+}
